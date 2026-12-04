@@ -1,0 +1,33 @@
+UCI satir                                  21263
+UCI tanimlayici grubu                      15164
+UCI benzersiz 3-ondalik bilesim            14577
+UCI tekrarli satir                         8521
+UCI tekrarli grup                          2422
+3DSC satir                                 5773
+3DSC benzersiz formula_sc                  5759
+3DSC benzersiz 3-ondalik bilesim           5628
+ortak benzersiz 3-ondalik bilesim          3546
+UCI satir (ortak bilesim)                  6459
+UCI tanimlayici grubu (ortak)              3741
+UCI tekrarli grup (ortak)                  967
+UCI tekrarli satir (ortak)                 3685
+3DSC satir (ortak bilesim)                 3678
+
+F ortak degil - ortak (K^2): HAM 65.6 [47.9, 87.8] | STANDARDIZE 28.6 [7.0, 53.1]
+F oran (ortak degil / ortak): HAM 3.65 [2.51, 5.9] | STANDARDIZE 1.64 [1.12, 2.67]
+
+Lojistik (tekrarli gruplar, dahil=3DSC'de, n=2422):
+  log10(sd+0.1)               -0.306  [-0.485, -0.124]  OR/10x=0.74
+  log10(n)                     1.675  [ 1.273,  2.082]
+  iron-based (vs cuprate)      0.949  [ 0.629,  1.273]
+  other (vs cuprate)           1.804  [ 1.543,  2.071]
+
+Mantel-Haenszel OR (sd>5 K dahil olma, aile x boyut katmanlari): 0.252 [0.179, 0.342] | ham OR 0.135
+                  size   mean
+fam        cls               
+cuprate    sd<=5   547  0.238
+           sd>5    523  0.119
+iron-based sd<=5   201  0.428
+           sd>5     31  0.032
+other      sd<=5  1083  0.631
+           sd>5     37  0.135

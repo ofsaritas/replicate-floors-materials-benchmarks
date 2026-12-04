@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Replicate floors in materials benchmarks: code, protocol and out-of-fold predictions"
+authors:
+  - family-names: "Sarıtaş"
+    given-names: "Ömer Faruk"
+    affiliation: "Department of Computer Engineering, Kayseri University"
+license: MIT
+repository-code: "https://github.com/ofsaritas/replicate-floors-materials-benchmarks"

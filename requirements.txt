@@ -1,0 +1,11 @@
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.0
+lightgbm==4.7.0
+xgboost==3.2.0
+catboost==1.2.10
+optuna==4.9.0
+torch==2.5.1
+pymatgen==2026.10.24
+matplotlib==3.11.1

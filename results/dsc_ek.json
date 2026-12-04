@@ -1,0 +1,131 @@
+{
+ "counting_units": {
+  "UCI satir": 21263,
+  "UCI tanimlayici grubu": 15164,
+  "UCI benzersiz 3-ondalik bilesim": 14577,
+  "UCI tekrarli satir": 8521,
+  "UCI tekrarli grup": 2422,
+  "3DSC satir": 5773,
+  "3DSC benzersiz formula_sc": 5759,
+  "3DSC benzersiz 3-ondalik bilesim": 5628,
+  "ortak benzersiz 3-ondalik bilesim": 3546,
+  "UCI satir (ortak bilesim)": 6459,
+  "UCI tanimlayici grubu (ortak)": 3741,
+  "UCI tekrarli grup (ortak)": 967,
+  "UCI tekrarli satir (ortak)": 3685,
+  "3DSC satir (ortak bilesim)": 3678
+ },
+ "F_difference": {
+  "point": {
+   "raw_common": 24.73534495981821,
+   "raw_non": 90.36062159033278,
+   "std_common": 44.42983540892907,
+   "std_non": 73.0657280474985
+  },
+  "raw_diff": 65.62527663051458,
+  "raw_diff_ci": [
+   47.92919157359611,
+   87.78007108417509
+  ],
+  "std_diff": 28.635892638569423,
+  "std_diff_ci": [
+   7.015659503522102,
+   53.130383231761535
+  ],
+  "raw_ratio": 3.6530972879950037,
+  "raw_ratio_ci": [
+   2.507422485283824,
+   5.89588336465743
+  ],
+  "std_ratio": 1.6445194400340826,
+  "std_ratio_ci": [
+   1.124088306407796,
+   2.6737154857079393
+  ],
+  "ci_common_raw": [
+   15.940329999654384,
+   34.56337784803904
+  ],
+  "ci_non_raw": [
+   75.16553867380537,
+   110.0624913849128
+  ],
+  "ci_common_std": [
+   29.532446841376604,
+   60.005890518965714
+  ],
+  "ci_non_std": [
+   58.92731328738178,
+   91.06749245175655
+  ],
+  "weights": {
+   "cuprate": 0.4802253256660016,
+   "iron-based": 0.08743105269334585,
+   "other": 0.4323436216406525
+  }
+ },
+ "logit_included_on_sd": {
+  "log10(sd+0.1)": {
+   "coef": -0.30620118834713983,
+   "ci": [
+    -0.48455615534273744,
+    -0.12419667705770247
+   ]
+  },
+  "log10(n)": {
+   "coef": 1.674890514066413,
+   "ci": [
+    1.2726927057027542,
+    2.081904355462547
+   ]
+  },
+  "iron-based (vs cuprate)": {
+   "coef": 0.9493489022682702,
+   "ci": [
+    0.6294050216069524,
+    1.2731046475540255
+   ]
+  },
+  "other (vs cuprate)": {
+   "coef": 1.803947492156224,
+   "ci": [
+    1.542759507297861,
+    2.0707969168406786
+   ]
+  }
+ },
+ "mantel_haenszel_sd_gt5": {
+  "OR": 0.2519854474821834,
+  "ci": [
+   0.1793431505464126,
+   0.34180899352510624
+  ],
+  "crude_OR": 0.13479179117651438
+ },
+ "inclusion_by_family_class": {
+  "cuprate|sd<=5": {
+   "groups": 547,
+   "rate": 0.238
+  },
+  "cuprate|sd>5": {
+   "groups": 523,
+   "rate": 0.119
+  },
+  "iron-based|sd<=5": {
+   "groups": 201,
+   "rate": 0.428
+  },
+  "iron-based|sd>5": {
+   "groups": 31,
+   "rate": 0.032
+  },
+  "other|sd<=5": {
+   "groups": 1083,
+   "rate": 0.631
+  },
+  "other|sd>5": {
+   "groups": 37,
+   "rate": 0.135
+  }
+ }
+}

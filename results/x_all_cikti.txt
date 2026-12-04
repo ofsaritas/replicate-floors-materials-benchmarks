@@ -1,0 +1,62 @@
+
+=== UCI 464 | tekrarli satir 8521 grup 2422 | tum satir 21263
+ ozdeslikler: {'max_rel_err_pairsum_vs_nSS': 4.09e-16, 'K2m_vs_weighted': 0.0, 'ratio_K2m1_over_K2m': 1.0, 'm_over_m_minus_1': 1.0, 'pairs_m': 35500.0}
+ hizalama RMSE_rep: {'LightGBM': 9.686, 'XGBoost': 9.777, 'CatBoost': 9.545, 'RandomForest': 9.722, 'ExtraTrees': 10.059, 'MLP': 10.018, 'Ridge': 16.949} | makale: {'XGBoost': 9.78, 'LightGBM': 9.69, 'ExtraTrees': 10.06, 'CatBoost': 9.55, 'RandomForest': 9.72, 'MLP': 10.02, 'Ridge': 16.95}
+  D           46.1998  [  36.7696,   57.3430]
+  F           61.9803  [  51.4783,   73.8797]
+  pooled      64.5464  [  51.9114,   79.4852]
+  K          114.1660  [  61.8363,  158.2868]
+  KminusF     52.1858  [   8.0878,   86.7254]
+  KoverF       1.8420  [   1.1511,    2.2546]
+  var_rep   1199.4152  [1106.1857, 1284.6771]
+  R2_D         0.9615  [   0.9525,    0.9689]
+  R2_F         0.9483  [   0.9383,    0.9569]
+  R2_K         0.9048  [   0.8681,    0.9470]
+  R2real_F     0.8966  [   0.8766,    0.9138]
+  R2real_K     0.8096  [   0.7362,    0.8939]
+  LightGBM     MSE  93.8181 [ 78.4174, 110.5316]  R2_rep 0.9218 [0.9073, 0.9343]  E  47.6183 [ 38.8500,  57.2923]  D/MSE 0.492 F/MSE 0.661
+  XGBoost      MSE  95.5934 [ 79.9832, 112.7827]  R2_rep 0.9203 [0.9051, 0.9334]  E  49.3936 [ 40.3750,  59.6280]  D/MSE 0.483 F/MSE 0.648
+  CatBoost     MSE  91.1127 [ 77.0475, 106.6166]  R2_rep 0.9240 [0.9108, 0.9354]  E  44.9129 [ 37.5585,  53.9447]  D/MSE 0.507 F/MSE 0.680
+  RandomForest MSE  94.5203 [ 79.5696, 111.1290]  R2_rep 0.9212 [0.9070, 0.9335]  E  48.3205 [ 40.1060,  57.7079]  D/MSE 0.489 F/MSE 0.656
+  ExtraTrees   MSE 101.1882 [ 83.4172, 121.2832]  R2_rep 0.9156 [0.8977, 0.9298]  E  54.9884 [ 43.6123,  68.7244]  D/MSE 0.457 F/MSE 0.613
+  MLP          MSE 100.3702 [ 85.9277, 115.4798]  R2_rep 0.9163 [0.9023, 0.9288]  E  54.1704 [ 45.1356,  64.5785]  D/MSE 0.460 F/MSE 0.618
+  Ridge        MSE 287.2844 [264.9842, 312.1477]  R2_rep 0.7605 [0.7389, 0.7790]  E 241.0846 [220.5357, 263.0177]  D/MSE 0.161 F/MSE 0.216
+ iliski: {'mean_n': 3.5182, 'max_n': 110, 'share_groups_s2_zero': 0.0194, 'spearman_n_s2': 0.2352, 'loglog_slope': 1.5842, 'top10_pair_share': 0.4025, 'top10_row_share': 0.0536, 'mean_s2_n0': 55.5183, 'mean_s2_n1': 61.9803, 'mean_s2_n2': 108.571, 'spearman_ci': [0.20170765107708719, 0.2728499824072426]} | P(K>F) bootstrap: 0.9905
+
+=== SuperCon2 | tekrarli satir 12459 grup 1193 | tum satir 13942
+ ozdeslikler: {'max_rel_err_pairsum_vs_nSS': 3.12e-15, 'K2m_vs_weighted': 0.0, 'ratio_K2m1_over_K2m': 1.0, 'm_over_m_minus_1': 1.0, 'pairs_m': 1280000.0}
+ hizalama RMSE_rep: {'LightGBM': 30.392, 'ExtraTrees': 29.953} | makale: {'ExtraTrees': 29.95, 'LightGBM': 30.38}
+  D          463.1269  [ 347.1350,  586.8791]
+  F          502.1848  [ 385.4074,  629.1489]
+  pooled     512.1692  [ 385.7248,  649.0931]
+  K          458.6563  [ 232.8918,  796.6959]
+  KminusF    -43.5285  [-248.0149,  242.9398]
+  KoverF       0.9133  [   0.5248,    1.4913]
+  var_rep   1694.1856  [1158.0159, 2467.9779]
+  R2_D         0.7266  [   0.6208,    0.7980]
+  R2_F         0.7036  [   0.5939,    0.7795]
+  R2_K         0.7293  [   0.4799,    0.8665]
+  R2real_F     0.4072  [   0.1877,    0.5591]
+  R2real_K     0.4586  [  -0.0402,    0.7331]
+  LightGBM     MSE 923.7032 [722.2156, 1187.4683]  R2_rep 0.4548 [0.2774, 0.5806]  E 460.5762 [332.5033, 645.9115]  D/MSE 0.501 F/MSE 0.544
+  ExtraTrees   MSE 897.1969 [695.1367, 1139.5844]  R2_rep 0.4704 [0.3000, 0.5940]  E 434.0700 [306.0443, 605.5880]  D/MSE 0.516 F/MSE 0.560
+ iliski: {'mean_n': 10.4434, 'max_n': 1135, 'share_groups_s2_zero': 0.1266, 'spearman_n_s2': 0.3631, 'loglog_slope': 0.9375, 'top10_pair_share': 0.8738, 'top10_row_share': 0.243, 'mean_s2_n0': 407.8978, 'mean_s2_n1': 502.1848, 'mean_s2_n2': 458.8667, 'spearman_ci': [0.3139042920627345, 0.4125125917604067]} | P(K>F) bootstrap: 0.3805
+
+=== Band gap | tekrarli satir 1902 grup 465 | tum satir 6354
+ ozdeslikler: {'max_rel_err_pairsum_vs_nSS': 1.98e-16, 'K2m_vs_weighted': 0.0, 'ratio_K2m1_over_K2m': 1.0, 'm_over_m_minus_1': 1.0, 'pairs_m': 6870.0}
+ hizalama RMSE_rep: {'LightGBM': 1.03, 'ExtraTrees': 1.451} | makale: {'LightGBM': 1.03, 'ExtraTrees': 1.45}
+  D            0.0184  [   0.0142,    0.0229]
+  F            0.0253  [   0.0193,    0.0326]
+  pooled       0.0243  [   0.0187,    0.0306]
+  K            0.0203  [   0.0141,    0.0277]
+  KminusF     -0.0049  [  -0.0113,    0.0009]
+  KoverF       0.8051  [   0.6055,    1.0368]
+  var_rep      2.4047  [   1.8737,    2.9638]
+  R2_D         0.9924  [   0.9894,    0.9945]
+  R2_F         0.9895  [   0.9851,    0.9925]
+  R2_K         0.9915  [   0.9874,    0.9943]
+  R2real_F     0.9790  [   0.9702,    0.9851]
+  R2real_K     0.9831  [   0.9749,    0.9887]
+  LightGBM     MSE   1.0599 [  0.8170,   1.3240]  R2_rep 0.5592 [0.4853, 0.6198]  E   1.0415 [  0.8005,   1.3078]  D/MSE 0.017 F/MSE 0.024
+  ExtraTrees   MSE   2.1052 [  1.4810,   2.8381]  R2_rep 0.1245 [-0.0148, 0.2659]  E   2.0868 [  1.4620,   2.8196]  D/MSE 0.009 F/MSE 0.012
+ iliski: {'mean_n': 4.0903, 'max_n': 27, 'share_groups_s2_zero': 0.0237, 'spearman_n_s2': 0.2229, 'loglog_slope': 0.5475, 'top10_pair_share': 0.1657, 'top10_row_share': 0.0741, 'mean_s2_n0': 0.0281, 'mean_s2_n1': 0.0253, 'mean_s2_n2': 0.0209, 'spearman_ci': [0.13929524548515648, 0.3038140464527595]} | P(K>F) bootstrap: 0.0445
